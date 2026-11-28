@@ -34,8 +34,7 @@ Tugas_Praktikum/
 ├── converter.py            # Konversi dan validasi bilangan
 ├── README.md
 └── assets/
-    ├── menu_background.png
-    └── bytequest_ui_kit.png # Referensi visual
+    └── menu_background.png
 ```
 
 ## Materi yang digunakan
